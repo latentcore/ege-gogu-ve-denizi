@@ -1,0 +1,4 @@
+# Birleştirmeden önce alınan asılların sha256 başı (16), bayt, dosya. Bunlar hiç değiştirilmedi.
+eac7af917ed2e649  354911  Ege_Gogu.html
+572aefb0a09d51c4  358713  Lodos_Denizi_v10.html
+30b425c68fecbb0d  152252659  Ege_Gogu_TEK.html

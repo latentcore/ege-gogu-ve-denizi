@@ -1,0 +1,8 @@
+# ham indirmeler ve ara ürünler (BUILD.md, «Regenerating the data»)
+_ham/
+_is/
+__pycache__/
+*.pyc
+*.tmp
+# 153 MB: GitHub Releases ekine konur
+Ege_Gogu_Deniz_TEK.html

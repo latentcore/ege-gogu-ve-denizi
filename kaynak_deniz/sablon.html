@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ege Göğü ve Denizi · Martı 180 ve Lodos kalyonu</title>
+<!--
+  EGE GÖĞÜ — gerçek Ege'de genel havacılık uçuş simülasyonu (WebGL2, tek HTML + veri klasörü).
+  Arazi: Copernicus DEM GLO-30 · Uydu: Copernicus Sentinel-2 (2025) · Arazi örtüsü: ESA WorldCover 2021
+  Binalar, yollar, pistler: © OpenStreetMap katkıcıları (ODbL) · Uçak modeli, kokpit ve sesler: FlightGear c172p
+  (c172p-team, GPL-2.0) · Ayrıntı dokuları: ambientCG (CC0) · Okyanus, atmosfer, son işlem, kalyon, serpinti, kıyı dalgası, yarış: Lodos Denizi motoru (v10).
+  Kod: Claude (Anthropic). Lisans ve atıflar için OKU_BENI.md.
+-->
+<style>
+/*CSS*/
+</style>
+<canvas id="gl"></canvas>
+<div id="boot"><div class="mark">EGE GÖĞÜ · DENİZİ</div><div class="bar"><i id="bootBar"></i></div><div id="bootMsg">hazırlanıyor</div></div>
+<div id="fatal"><h2>Çizici başlatılamadı</h2><p id="fatalMsg"></p><pre id="fatalLog"></pre></div>
+<div id="hud">
+  <div class="hstrip">
+    <div class="hg"><div class="hb"><span id="hIas">0</span><em id="hIasU">kn</em></div><div class="hs" id="hsHiz">hız</div></div>
+    <div class="hg"><div class="hb"><span id="hAlt">0</span><em id="hAltU">ft</em></div><div class="hs" id="hsAlt">irtifa</div></div>
+    <div class="hg"><div class="hb sm"><span id="hVs">0</span><em id="hVsU">ft/dk</em></div><div class="hs" id="hsVs">dikey hız</div></div>
+    <div class="hg"><div class="hb sm" id="hHdg">000°</div><div class="hs" id="hsYon">yön</div></div>
+    <div class="hg wide"><div class="hs2" id="hThr">%0</div><div class="hs2" id="hFlap">flap 0°</div></div>
+  </div>
+  <div id="hDurum"></div>
+  <div id="hGorev"></div>
+  <div id="hMesaj"></div>
+  <div id="hPuan"></div>
+</div>
+<div id="count" aria-live="polite"></div>
+<canvas id="harita" width="760" height="760"></canvas>
+<div id="fps"></div>
+<div id="menu" role="dialog" aria-modal="true"><div class="mcard"><div id="mBaslik">EGE GÖĞÜ</div><div id="mAlt"></div><div id="mOgeler" role="menu"></div><div id="mAyak"></div><div id="mAtif">Copernicus DEM ve Sentinel-2 · ESA WorldCover · © OpenStreetMap katkıcıları · FlightGear c172p ve amfibi şamandıra (GPL-2.0) · JSBSim hidrodinamiği (A. Gidenstam, GPL-2.0) · ambientCG CC0 · Lodos Denizi kalyonu</div></div></div>
+<script>
+/*VERIJS*/
+</script>
+<!--VERI-->
+<script>
+"use strict";
+(() => {
+/*KOD*/
+})();
+</script>
+</html>
